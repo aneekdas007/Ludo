@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+*{
+	font-family: 'Poppins';
+	font-size: 20px;
+	padding: 0;
+	margin: 0;
+}
+
+
+/* The container */
+.container {
+  display: inline;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Hide the browser's default checkbox */
+.chk-box-input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+  position: absolute;
+  top: -25px;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #eee;
+  border-radius: 5px;
+}
+
+/* On mouse-over, add a grey background color */
+.checkmark:hover {
+  background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+.chk-box-input:checked ~ .checkmark {
+  background-color: #be33ff;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the checkmark when checked */
+.container .chk-box-input:checked ~ .checkmark:after {
+  display: block;
+}
+
+/* Style the checkmark/indicator */
+.checkmark:after {
+  left: 7px;
+  top: 1px;
+  width: 8px;
+  height: 15px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+
+
+
+body{
+	background-image: radial-gradient(grey,black);
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+}
+#cnv{
+	background-image: url(ludo.png);
+}
+#dice{
+	width: 145px;
+	height: 145px;
+	cursor: pointer;
+	display: inline-block;
+}
+.heading{
+	font-size: 50px;
+	text-align: center;
+	font-weight: bold;
+	font-family: 'Magneto';
+	color: #be33ff;
+	text-shadow: 3px 3px 3px black;
+	margin-bottom: 15px;
+}
+.subheading{
+	font-size: 35px;
+	padding: 10px;
+	font-weight: bold;
+	font-family: 'Magneto';
+	color: #ffaa33;
+	text-shadow: 3px 3px 3px black;
+}
+.gameArea{
+	display: inline-block;
+	margin-left: calc(50% - 400px);
+	padding: 15px;
+	border: 5px solid #52bdff;
+	border-radius: 10px;
+	margin-bottom: 20px;
+}
+.chooseArea{
+	margin-left: calc(50% - 200px);
+	margin-top: calc(50vh - 200px);
+	display: inline-block;
+}
+.player{
+	height: 60px;
+	width: 60px;
+	border-radius: 50%;
+	display: inline-block;
+}
+#red{
+	background-color: #d10000;
+}
+#blue{
+	background-color: #0084ff;
+}
+#yellow{
+	background-color: #f59b00;
+}
+#green{
+	background-color: #04db00;
+}
+.btn{
+	background-color: #ff2934;
+	border-radius: 7px;
+	border: 3px solid gold;
+	cursor: pointer;
+	color: gold;
+	font-weight: bold;
+	text-align: center;
+	padding: 10px;
+	font-size: 25px;
+}
+.btn:hover{
+	background-color: #e8111c;
+	transition: 0.2s ease-in;
+}
+#selHead{
+	position: relative;
+	left: -20px;
+}
+#playGame{
+	position: relative;
+	left: -20px;
+}
+.notifyBox{
+	border-radius: 10px;
+	font-size: 40px;
+	background-color: #be8aff;
+	border: 3px solid gold;
+	text-align: center;
+	padding: 20px;
+	display: inline-block;
+	position: fixed;
+	width: 30%;
+	font-weight: bold;
+	color: white;
+	text-shadow: 2px 2px 2px dodgerblue;
+	left: calc(35% - 20px);
+	top: calc(50vh - 70px);
+	z-index: 2;
+}
+@media screen and (max-width: 500px){
+	.notifyBox{
+		width: 70%;
+		left: calc(15% - 20px);
+	}
+}
+.notify-btn{
+	font-size: 20px;
+	padding: 5px 20px;
+}
+.turn{
+	width: 145px;
+	display: inline-block;
+	text-align: center;
+	color: white;
+}
+.turnColor{
+	height: 60px;
+	width: 60px;
+	border-radius: 50%;
+	border: 2px solid black;
+	display: inline-block;
+	position: relative;
+}
+.resultArea{
+	width: 70%;
+	margin-left: calc(15% - 15px);
+	margin-top: 25px;
+	padding: 15px;
+	border: 5px solid #52bdff;
+	border-radius: 10px;
+}
+#results{
+	width: 100%;
+}
+.resultHead{
+	font-size: 30px;
+	font-family: 'Magneto';
+	padding-bottom: 15px;
+	color: white;
+}
+.resultData .player{
+	font-size: 27px;
+	line-height: 60px;
+	display: inline-block;
+	width: 100px;
+	position: relative;
+	bottom: 20px;
+	color: white;
+}
+.resultData.position{
+	font-size: 27px;
+	line-height: 60px;
+	position: relative;
+	bottom: 20px;
+	color: white;
+}
+
+.hidden{
+	display: none;
+}

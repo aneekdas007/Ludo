@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<script type="text/javascript" src="script.js"></script>
+	</script>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title>Ludo Game</title>
+</head>
+<body>
+	<div class="notifyBox hidden" id="notifyBox"></div>
+
+	<main id="mainBox">
+		<div class="heading">Ludo Game</div>
+		<div class="chooseArea" id="chooseArea">
+			<div class="subheading" id="selHead">Select 2 to 4 players</div>
+			<label class="container">
+				<div class="player" id="red"></div>
+				<input class="chk-box-input chooseColor" id="#d10000" type="checkbox" checked="checked">
+				<span class="checkmark"></span>
+			</label>
+			<label class="container">
+				<div class="player" id="blue"></div>
+				<input class="chk-box-input chooseColor" id="#0084ff" type="checkbox">
+				<span class="checkmark"></span>
+			</label>
+			<label class="container">
+				<div class="player" id="yellow"></div>
+				<input class="chk-box-input chooseColor" id="#f59b00" type="checkbox" checked="checked">
+				<span class="checkmark"></span>
+			</label>
+			<label class="container">
+				<div class="player" id="green"></div>
+				<input class="chk-box-input chooseColor" id="#04db00" type="checkbox">
+				<span class="checkmark"></span>
+			</label>
+			<br>
+			<p align="center">
+				<button class="btn" id="playGame">Play Game!</button>
+			</p>
+		</div>
+
+		<div class="gameArea hidden" id="gameArea">
+			<canvas width="612" height="612" id="cnv"></canvas>
+			<div class="turn">
+				Player's turn:<br>
+				<div class="turnColor" id="turnColor"></div>
+				<img src="dice.png" id="dice">
+			</div>
+		</div>
+
+		<div class="resultArea hidden" id="resultArea">
+			<table id="results">
+				<tr class="headRow">
+					<td class="resultHead">
+						Player's Colour
+					</td>
+					<td class="resultHead" align="right">
+						Position
+					</td>
+				</tr>
+			</table>
+		</div>
+	</main>
+</body>
+</html>
